@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use or reference this architectural disclosure, please cite it as below."
+title: "Hölle Architecture and Kernel Hölle: Towards Liquid Computing and Hardware–Software Co-Design"
+version: 1.0.0
+date-released: 2026-12-12
+authors:
+  - name: "Aggregat 4"
+    affiliation: "Independent Multidisciplinary Research and Development Centre, Chile"
+keywords:
+  - "Hölle Architecture"
+  - "Liquid Computing"
+  - "Kernel Hölle"
+  - "hardware-software co-design"
+  - "multikernel"
+  - "Rust"
