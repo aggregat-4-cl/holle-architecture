@@ -64,4 +64,4 @@ At **Aggregat 4**, work continues to refine both the software stack and silicon 
 * **Attribution:** Aggregat 4 — Independent Multidisciplinary Research and Development Centre (Chile), 2025–2026.
 * **Copyright:** © 2025–2026 Aggregat 4 (Chile). All rights reserved. No part of this architectural disclosure, terminology, or conceptual framework may be reproduced, redistributed, or used without explicit attribution to **Aggregat 4**.
 
-* <meta name="google-site-verification" content="pdvgWR-NAGUWnAzUpiQMAeHqwmcX-85puMrLEEu4gRI" />
+
